@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,6 +7,8 @@ name = "dcat-ap-cross-version-validator-for-eu-mqa"
 version = "1.0.0"
 description = "DCAT-AP Cross-Version Validator for EU MQA: cross-version validation using the EU MQA SHACL validator"
 readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = [
     "requests>=2.31,<3",
